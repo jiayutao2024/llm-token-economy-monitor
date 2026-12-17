@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-17T19:51:31+08:00",
+    "collected_at": "2026-12-18T05:26:15+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -9,21 +9,21 @@
     "baseline_workbook": "八大指标20260806.xlsx",
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
-    "public_history_rows": 317,
-    "new_or_revised_history_rows": 1
+    "public_history_rows": 320,
+    "new_or_revised_history_rows": 4
   },
   "metrics": [
     {
       "metric_id": "macro_spy_djp",
       "name": "SPY / DJP",
       "family": "跨资产",
-      "value": 15.5738,
+      "value": 15.7169,
       "unit": "倍",
-      "percentile": 80.8,
-      "risk_percentile": 80.8,
-      "period": "2026-12-16",
+      "percentile": 81.8,
+      "risk_percentile": 81.8,
+      "period": "2026-12-17",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-16",
+      "source_date": "2026-12-17",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/SPY/",
       "source_tier": 2,
@@ -32,7 +32,7 @@
       "sample_count": 5057,
       "history_start": "2006-11-01",
       "note": "与底稿 SPY.OF/DJP.OF 收盘价口径一致。",
-      "processed_value": 15.573825503355703,
+      "processed_value": 15.716939890710382,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -42,28 +42,28 @@
           "macro_spy_djp"
         ]
       },
-      "history_sample_count": 5128
+      "history_sample_count": 5129
     },
     {
       "metric_id": "macro_discretionary_staples",
       "name": "可选消费 / 必需消费",
       "family": "风险偏好",
-      "value": 1.8949,
+      "value": 1.933,
       "unit": "倍",
-      "percentile": 87.1,
-      "risk_percentile": 87.1,
-      "period": "2026-12-16",
+      "percentile": 88.7,
+      "risk_percentile": 88.7,
+      "period": "2026-12-17",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-16",
+      "source_date": "2026-12-17",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/^SP500-25/",
       "source_tier": 2,
       "evidence_status": "public_validated",
       "freshness_days": 7,
       "sample_count": 5057,
-      "history_start": "2026-12-16",
+      "history_start": "2026-12-17",
       "note": "与底稿 S5COND.SPI/S5CONS.SPI 的价格指数口径一致。",
-      "processed_value": 1.8948995363214836,
+      "processed_value": 1.9330448090976355,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -73,16 +73,16 @@
           "macro_discretionary_staples"
         ]
       },
-      "history_sample_count": 5128
+      "history_sample_count": 5129
     },
     {
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.273,
+      "value": 106.046,
       "unit": "指数点",
-      "percentile": 96.5,
-      "risk_percentile": 96.5,
+      "percentile": 96.2,
+      "risk_percentile": 96.2,
       "period": "2026-12-17",
       "data_frequency": "日频（交易日）",
       "source_date": "2026-12-17",
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.273,
+      "processed_value": 106.046,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -110,13 +110,13 @@
       "metric_id": "macro_funding_kst",
       "name": "商业票据利率 + 贷存比 KST",
       "family": "流动性",
-      "value": 4.31,
+      "value": -9999.0,
       "unit": "% / KST",
-      "percentile": 88.2,
-      "risk_percentile": 88.2,
-      "period": "2026-12-15",
+      "percentile": 44.0,
+      "risk_percentile": 44.0,
+      "period": "2026-12-16",
       "data_frequency": "周频",
-      "source_date": "2026-12-15",
+      "source_date": "2026-12-16",
       "source_name": "美联储 CP 与 H.8",
       "source_url": "https://www.federalreserve.gov/releases/cp/",
       "source_tier": 1,
@@ -127,10 +127,10 @@
       "note": "与底稿同口径：90天AA非金融商业票据利率，以及对商业银行贷款/存款比的 KST；两项底稿分位取均值。",
       "secondary_value": 1.7836,
       "secondary_period": "2026-12-02",
-      "cp_period": "2026-12-15",
-      "cp_percentile": 89.9,
+      "cp_period": "2026-12-16",
+      "cp_percentile": 1.5,
       "ldr_kst_percentile": 86.6,
-      "cp_processed_value": 4.31,
+      "cp_processed_value": -9999.0,
       "ldr_processed_value": 1.7836402759021186,
       "calculation": "mean(extended_percentile(CP90), extended_percentile(KST(LDR)))",
       "kst_parameters": {
@@ -164,7 +164,7 @@
         ]
       },
       "history_sample_count": {
-        "cp": 3434,
+        "cp": 3435,
         "ldr_kst": 1063
       }
     },
