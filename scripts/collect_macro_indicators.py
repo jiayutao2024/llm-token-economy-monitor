@@ -541,6 +541,12 @@ def main() -> int:
         snapshot["meta"]["last_attempt_at"] = datetime.now(CN_TZ).isoformat(timespec="seconds")
         snapshot["meta"]["status"] = "stale_fallback"
         snapshot["errors"] = [f"{type(exc).__name__}: {exc}"]
+    # Legacy fallback snapshots used an inverted ECY percentile.
+    for row in snapshot["metrics"]:
+        if row["metric_id"] == "macro_excess_cape_yield":
+            row["risk_direction"] = "lower_is_riskier"
+            row["percentile"] = row["risk_percentile"] = row["raw_percentile"]
+            row["note"] = "Shiller Excess CAPE Yield 使用原始分位，越低风险越高。当月值可能含估算。"
     output.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     history = root / "data" / "macro_history.jsonl"
     existing = [line for line in history.read_text(encoding="utf-8").splitlines() if line.strip()] if history.exists() else []

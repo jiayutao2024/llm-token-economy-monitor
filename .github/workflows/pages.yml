@@ -54,6 +54,9 @@ jobs:
         run: |
           cp .history-store/data/history.jsonl data/history.jsonl
           cp .history-store/data/unified_history.jsonl data/unified_history.jsonl
+          if [ -s .history-store/data/macro_indicators_latest.json ]; then
+            cp .history-store/data/macro_indicators_latest.json data/
+          fi
           if [ -f .history-store/data/macro_history.jsonl ]; then
             cp .history-store/data/macro_history.jsonl data/macro_history.jsonl
           else
@@ -88,6 +91,8 @@ jobs:
           cp ../data/unified_history.jsonl data/unified_history.jsonl
           cp ../data/macro_history.jsonl data/macro_history.jsonl
           cp ../data/macro_public_history.jsonl data/macro_public_history.jsonl
+          cp ../data/macro_indicators_latest.json data/
+          git add data/macro_indicators_latest.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/history.jsonl data/unified_history.jsonl data/macro_history.jsonl data/macro_public_history.jsonl
