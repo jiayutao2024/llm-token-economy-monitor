@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "collected_at": "2026-12-17T18:12:23+08:00",
+    "timezone": "Asia/Shanghai",
+    "method": "Wind-baseline CDF + deduplicated post-baseline public history",
+    "indicator_count": 8,
+    "status": "partial",
+    "baseline_generated_at": "2026-08-06T12:58:04+08:00",
+    "baseline_workbook": "八大指标20260806.xlsx",
+    "source_validation_status": "passed",
+    "source_validation_at": "2026-08-06T12:58:06+08:00",
+    "public_history_rows": 317,
+    "new_or_revised_history_rows": 7
+  },
+  "metrics": [
+    {
+      "metric_id": "macro_spy_djp",
+      "name": "SPY / DJP",
+      "family": "跨资产",
+      "value": 15.5738,
+      "unit": "倍",
+      "percentile": 80.8,
+      "risk_percentile": 80.8,
+      "period": "2026-12-16",
+      "data_frequency": "日频（交易日）",
+      "source_date": "2026-12-16",
+      "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
+      "source_url": "https://finance.yahoo.com/quote/SPY/",
+      "source_tier": 2,
+      "evidence_status": "public_validated",
+      "freshness_days": 7,
+      "sample_count": 5057,
+      "history_start": "2006-11-01",
+      "note": "与底稿 SPY.OF/DJP.OF 收盘价口径一致。",
+      "processed_value": 15.573825503355703,
+      "baseline_as_of": "2026-08-05",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_spy_djp"
+        ]
+      },
+      "history_sample_count": 5128
+    },
+    {
+      "metric_id": "macro_discretionary_staples",
+      "name": "可选消费 / 必需消费",
+      "family": "风险偏好",
+      "value": 1.8949,
+      "unit": "倍",
+      "percentile": 87.1,
+      "risk_percentile": 87.1,
+      "period": "2026-12-16",
+      "data_frequency": "日频（交易日）",
+      "source_date": "2026-12-16",
+      "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
+      "source_url": "https://finance.yahoo.com/quote/^SP500-25/",
+      "source_tier": 2,
+      "evidence_status": "public_validated",
+      "freshness_days": 7,
+      "sample_count": 5057,
+      "history_start": "2026-12-16",
+      "note": "与底稿 S5COND.SPI/S5CONS.SPI 的价格指数口径一致。",
+      "processed_value": 1.8948995363214836,
+      "baseline_as_of": "2026-08-05",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_discretionary_staples"
+        ]
+      },
+      "history_sample_count": 5128
+    },
+    {
+      "metric_id": "macro_dxy",
+      "name": "美元流动性",
+      "family": "流动性",
+      "value": 106.286,
+      "unit": "指数点",
+      "percentile": 96.5,
+      "risk_percentile": 96.5,
+      "period": "2026-12-17",
+      "data_frequency": "日频（交易日）",
+      "source_date": "2026-12-17",
+      "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
+      "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "source_tier": 2,
+      "evidence_status": "public_validated",
+      "freshness_days": 7,
+      "sample_count": 5252,
+      "history_start": "1985-01-01",
+      "note": "美元指数收盘值，与底稿逐点回测。",
+      "processed_value": 106.286,
+      "baseline_as_of": "2026-08-05",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_dxy"
+        ]
+      },
+      "history_sample_count": 5328
+    },
+    {
+      "metric_id": "macro_funding_kst",
+      "name": "商业票据利率 + 贷存比 KST",
+      "family": "流动性",
+      "value": 4.31,
+      "unit": "% / KST",
+      "percentile": 88.2,
+      "risk_percentile": 88.2,
+      "period": "2026-12-15",
+      "data_frequency": "周频",
+      "source_date": "2026-12-15",
+      "source_name": "美联储 CP 与 H.8",
+      "source_url": "https://www.federalreserve.gov/releases/cp/",
+      "source_tier": 1,
+      "evidence_status": "official_calculated",
+      "freshness_days": 14,
+      "sample_count": 1048,
+      "history_start": "2017-09-06",
+      "note": "与底稿同口径：90天AA非金融商业票据利率，以及对商业银行贷款/存款比的 KST；两项底稿分位取均值。",
+      "secondary_value": 1.7836,
+      "secondary_period": "2026-12-02",
+      "cp_period": "2026-12-15",
+      "cp_percentile": 89.9,
+      "ldr_kst_percentile": 86.6,
+      "cp_processed_value": 4.31,
+      "ldr_processed_value": 1.7836402759021186,
+      "calculation": "mean(extended_percentile(CP90), extended_percentile(KST(LDR)))",
+      "kst_parameters": {
+        "roc": [
+          10,
+          13,
+          15,
+          20
+        ],
+        "sma": [
+          10,
+          13,
+          15,
+          20
+        ],
+        "weights": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "baseline_as_of": "2026-08-04",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_cp_rate",
+          "macro_ldr_kst"
+        ]
+      },
+      "history_sample_count": {
+        "cp": 3434,
+        "ldr_kst": 1063
+      }
+    },
+    {
+      "metric_id": "macro_cpi_18roc",
+      "name": "CPI 18个月 ROC",
+      "family": "通胀",
+      "value": 5.2744,
+      "unit": "%",
+      "percentile": 82.9,
+      "risk_percentile": 82.9,
+      "period": "2026-11-30",
+      "data_frequency": "月频",
+      "source_date": "2026-11-30",
+      "source_name": "美国劳工统计局 BLS",
+      "source_url": "https://www.bls.gov/cpi/data.htm",
+      "source_tier": 1,
+      "evidence_status": "official_calculated",
+      "freshness_days": 75,
+      "sample_count": 240,
+      "history_start": "2008-07-31",
+      "note": "与底稿同口径：美国季调 CPI 的18个月变化率；先做 ROC18，再进入底稿历史分布计算分位。",
+      "calculation": "CPI(t)/CPI(t-18m)-1",
+      "processed_value": 0.05274397287559873,
+      "baseline_as_of": "2026-06-30",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_cpi_18roc"
+        ]
+      },
+      "history_sample_count": 245
+    },
+    {
+      "metric_id": "macro_dividend_yield",
+      "name": "股息率 KST",
+      "family": "估值",
+      "value": 1.08,
+      "unit": "%",
+      "percentile": 75.5,
+      "risk_percentile": 75.5,
+      "period": "2026-07-31",
+      "data_frequency": "月频",
+      "source_date": "2026-07-31",
+      "source_name": "标准普尔股息率公开月表（Multpl 展示）",
+      "source_url": "https://www.multpl.com/s-p-500-dividend-yield/table/by-month",
+      "source_tier": 2,
+      "evidence_status": "stale_fallback",
+      "freshness_days": 75,
+      "sample_count": 241,
+      "history_start": "1873-09-30",
+      "note": "与底稿同口径：先取 1/股息率，再按指定参数计算 KST，最后进入底稿历史分布。",
+      "processed_value": 1.7575395387074793,
+      "calculation": "KST(1/dividend yield)",
+      "kst_parameters": {
+        "roc": [
+          9,
+          12,
+          18,
+          24
+        ],
+        "sma": [
+          6,
+          6,
+          6,
+          9
+        ],
+        "weights": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "baseline_as_of": "2026-07-31",
+      "percentile_method": "Wind底稿历史CDF + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_dividend_kst"
+        ]
+      },
+      "collection_error": "Valuation: URLError: <urlopen error [Errno 111] Connection refused>",
+      "history_sample_count": 245
+    },
+    {
+      "metric_id": "macro_margin_kst",
+      "name": "保证金余额 KST",
+      "family": "杠杆资金",
+      "value": 5.5478,
+      "unit": "KST",
+      "percentile": 97.3,
+      "risk_percentile": 97.3,
+      "period": "2026-11-30",
+      "data_frequency": "月频",
+      "source_date": "2026-11-30",
+      "source_name": "FINRA 保证金统计",
+      "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+      "source_tier": 1,
+      "evidence_status": "official_calculated",
+      "freshness_days": 75,
+      "sample_count": 240,
+      "history_start": "1999-09-30",
+      "note": "与底稿同口径：FINRA 客户证券保证金账户借方余额按指定参数计算 KST。",
+      "underlying_value": 1360714.0,
+      "underlying_unit": "USD million",
+      "processed_value": 5.547792650935035,
+      "calculation": "KST(FINRA margin debit balance)",
+      "kst_parameters": {
+        "roc": [
+          9,
+          12,
+          18,
+          24
+        ],
+        "sma": [
+          6,
+          6,
+          6,
+          9
+        ],
+        "weights": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "baseline_as_of": "2026-06-30",
+      "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_margin_kst"
+        ]
+      },
+      "history_sample_count": 244
+    },
+    {
+      "metric_id": "macro_excess_cape_yield",
+      "name": "超额 CAPE 收益率",
+      "family": "估值",
+      "value": 0.9736,
+      "unit": "%",
+      "percentile": 0.8,
+      "risk_percentile": 0.8,
+      "period": "2026-08-01",
+      "data_frequency": "月频",
+      "source_date": "2026-08-01",
+      "source_name": "Robert Shiller ie_data.xls",
+      "source_url": "https://shillerdata.com/",
+      "source_tier": 1,
+      "evidence_status": "stale_fallback",
+      "freshness_days": 75,
+      "sample_count": 243,
+      "history_start": "1881-01-01",
+      "note": "Shiller Excess CAPE Yield 使用原始分位，越低风险越高。当月值可能含估算。",
+      "raw_percentile": 0.8,
+      "processed_value": 0.009735644305289917,
+      "calculation": "Shiller ie_data.xls: Excess CAPE Yield",
+      "baseline_as_of": "2026-08-01",
+      "percentile_method": "Wind底稿历史CDF + PERCENTRANK.EXC插值",
+      "source_validation": {
+        "status": "passed",
+        "validated_at": "2026-08-06T12:58:06+08:00",
+        "checks": [
+          "macro_excess_cape_yield"
+        ]
+      },
+      "collection_error": "Valuation: URLError: <urlopen error [Errno 111] Connection refused>",
+      "history_sample_count": 245,
+      "risk_direction": "lower_is_riskier"
+    }
+  ],
+  "errors": [
+    "Valuation: URLError: <urlopen error [Errno 111] Connection refused>"
+  ]
+}
