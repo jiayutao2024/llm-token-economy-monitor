@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-18T05:26:15+08:00",
+    "collected_at": "2026-12-18T10:36:46+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -9,15 +9,15 @@
     "baseline_workbook": "八大指标20260806.xlsx",
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
-    "public_history_rows": 320,
-    "new_or_revised_history_rows": 4
+    "public_history_rows": 321,
+    "new_or_revised_history_rows": 2
   },
   "metrics": [
     {
       "metric_id": "macro_spy_djp",
       "name": "SPY / DJP",
       "family": "跨资产",
-      "value": 15.7169,
+      "value": 15.7189,
       "unit": "倍",
       "percentile": 81.8,
       "risk_percentile": 81.8,
@@ -32,7 +32,7 @@
       "sample_count": 5057,
       "history_start": "2006-11-01",
       "note": "与底稿 SPY.OF/DJP.OF 收盘价口径一致。",
-      "processed_value": 15.716939890710382,
+      "processed_value": 15.718907103825137,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -79,13 +79,13 @@
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.046,
+      "value": 105.941,
       "unit": "指数点",
-      "percentile": 96.2,
-      "risk_percentile": 96.2,
-      "period": "2026-12-17",
+      "percentile": 96.0,
+      "risk_percentile": 96.0,
+      "period": "2026-12-18",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-17",
+      "source_date": "2026-12-18",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "source_tier": 2,
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.046,
+      "processed_value": 105.941,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -104,7 +104,7 @@
           "macro_dxy"
         ]
       },
-      "history_sample_count": 5328
+      "history_sample_count": 5329
     },
     {
       "metric_id": "macro_funding_kst",
