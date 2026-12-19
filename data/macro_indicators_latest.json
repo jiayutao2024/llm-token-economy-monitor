@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-19T05:16:26+08:00",
+    "collected_at": "2026-12-19T10:27:53+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -9,8 +9,8 @@
     "baseline_workbook": "八大指标20260806.xlsx",
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
-    "public_history_rows": 324,
-    "new_or_revised_history_rows": 4
+    "public_history_rows": 325,
+    "new_or_revised_history_rows": 2
   },
   "metrics": [
     {
@@ -79,7 +79,7 @@
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.424,
+      "value": 106.441,
       "unit": "指数点",
       "percentile": 96.8,
       "risk_percentile": 96.8,
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.424,
+      "processed_value": 106.441,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -112,8 +112,8 @@
       "family": "流动性",
       "value": -9999.0,
       "unit": "% / KST",
-      "percentile": 44.0,
-      "risk_percentile": 44.0,
+      "percentile": 46.5,
+      "risk_percentile": 46.5,
       "period": "2026-12-17",
       "data_frequency": "周频",
       "source_date": "2026-12-17",
@@ -123,15 +123,15 @@
       "evidence_status": "official_calculated",
       "freshness_days": 14,
       "sample_count": 1048,
-      "history_start": "2017-09-06",
+      "history_start": "2017-09-13",
       "note": "与底稿同口径：90天AA非金融商业票据利率，以及对商业银行贷款/存款比的 KST；两项底稿分位取均值。",
-      "secondary_value": 1.7836,
-      "secondary_period": "2026-12-02",
+      "secondary_value": 2.4606,
+      "secondary_period": "2026-12-09",
       "cp_period": "2026-12-17",
       "cp_percentile": 1.5,
-      "ldr_kst_percentile": 86.6,
+      "ldr_kst_percentile": 91.4,
       "cp_processed_value": -9999.0,
-      "ldr_processed_value": 1.7836402759021186,
+      "ldr_processed_value": 2.4606448858996917,
       "calculation": "mean(extended_percentile(CP90), extended_percentile(KST(LDR)))",
       "kst_parameters": {
         "roc": [
@@ -165,7 +165,7 @@
       },
       "history_sample_count": {
         "cp": 3436,
-        "ldr_kst": 1063
+        "ldr_kst": 1064
       }
     },
     {
