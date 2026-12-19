@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-19T10:27:53+08:00",
+    "collected_at": "2026-12-19T18:56:02+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -10,7 +10,7 @@
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
     "public_history_rows": 325,
-    "new_or_revised_history_rows": 2
+    "new_or_revised_history_rows": 0
   },
   "metrics": [
     {
