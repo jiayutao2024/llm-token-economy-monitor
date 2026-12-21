@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-21T04:38:07+08:00",
+    "collected_at": "2026-12-21T10:27:42+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -9,8 +9,8 @@
     "baseline_workbook": "八大指标20260806.xlsx",
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
-    "public_history_rows": 325,
-    "new_or_revised_history_rows": 0
+    "public_history_rows": 326,
+    "new_or_revised_history_rows": 1
   },
   "metrics": [
     {
@@ -79,13 +79,13 @@
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.441,
+      "value": 106.284,
       "unit": "指数点",
-      "percentile": 96.8,
-      "risk_percentile": 96.8,
-      "period": "2026-12-18",
+      "percentile": 96.5,
+      "risk_percentile": 96.5,
+      "period": "2026-12-21",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-18",
+      "source_date": "2026-12-21",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "source_tier": 2,
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.441,
+      "processed_value": 106.284,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -104,7 +104,7 @@
           "macro_dxy"
         ]
       },
-      "history_sample_count": 5329
+      "history_sample_count": 5330
     },
     {
       "metric_id": "macro_funding_kst",
