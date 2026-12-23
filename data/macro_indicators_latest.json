@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-23T11:30:46+08:00",
+    "collected_at": "2026-12-23T20:35:30+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -79,10 +79,10 @@
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.211,
+      "value": 106.329,
       "unit": "指数点",
-      "percentile": 96.4,
-      "risk_percentile": 96.4,
+      "percentile": 96.6,
+      "risk_percentile": 96.6,
       "period": "2026-12-23",
       "data_frequency": "日频（交易日）",
       "source_date": "2026-12-23",
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.211,
+      "processed_value": 106.329,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
