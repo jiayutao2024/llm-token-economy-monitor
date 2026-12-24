@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collected_at": "2026-12-24T20:43:30+08:00",
+    "collected_at": "2026-12-25T06:06:44+08:00",
     "timezone": "Asia/Shanghai",
     "method": "Wind-baseline CDF + deduplicated post-baseline public history",
     "indicator_count": 8,
@@ -9,21 +9,21 @@
     "baseline_workbook": "八大指标20260806.xlsx",
     "source_validation_status": "passed",
     "source_validation_at": "2026-08-06T12:58:06+08:00",
-    "public_history_rows": 338,
-    "new_or_revised_history_rows": 1
+    "public_history_rows": 340,
+    "new_or_revised_history_rows": 3
   },
   "metrics": [
     {
       "metric_id": "macro_spy_djp",
       "name": "SPY / DJP",
       "family": "跨资产",
-      "value": 16.0078,
+      "value": 16.2474,
       "unit": "倍",
-      "percentile": 83.8,
-      "risk_percentile": 83.8,
-      "period": "2026-12-23",
+      "percentile": 85.3,
+      "risk_percentile": 85.3,
+      "period": "2026-12-24",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-23",
+      "source_date": "2026-12-24",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/SPY/",
       "source_tier": 2,
@@ -32,7 +32,7 @@
       "sample_count": 5057,
       "history_start": "2006-11-01",
       "note": "与底稿 SPY.OF/DJP.OF 收盘价口径一致。",
-      "processed_value": 16.007846556233652,
+      "processed_value": 16.247366110623354,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -42,28 +42,28 @@
           "macro_spy_djp"
         ]
       },
-      "history_sample_count": 5133
+      "history_sample_count": 5134
     },
     {
       "metric_id": "macro_discretionary_staples",
       "name": "可选消费 / 必需消费",
       "family": "风险偏好",
-      "value": 1.9688,
+      "value": 1.9637,
       "unit": "倍",
-      "percentile": 90.3,
-      "risk_percentile": 90.3,
-      "period": "2026-12-23",
+      "percentile": 90.0,
+      "risk_percentile": 90.0,
+      "period": "2026-12-24",
       "data_frequency": "日频（交易日）",
-      "source_date": "2026-12-23",
+      "source_date": "2026-12-24",
       "source_name": "Yahoo Finance 公开行情（与 Wind 收盘价回测）",
       "source_url": "https://finance.yahoo.com/quote/^SP500-25/",
       "source_tier": 2,
       "evidence_status": "public_validated",
       "freshness_days": 7,
       "sample_count": 5057,
-      "history_start": "2026-12-23",
+      "history_start": "2026-12-24",
       "note": "与底稿 S5COND.SPI/S5CONS.SPI 的价格指数口径一致。",
-      "processed_value": 1.9688461729993527,
+      "processed_value": 1.963728622439391,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
@@ -73,16 +73,16 @@
           "macro_discretionary_staples"
         ]
       },
-      "history_sample_count": 5133
+      "history_sample_count": 5134
     },
     {
       "metric_id": "macro_dxy",
       "name": "美元流动性",
       "family": "流动性",
-      "value": 106.211,
+      "value": 106.064,
       "unit": "指数点",
-      "percentile": 96.4,
-      "risk_percentile": 96.4,
+      "percentile": 96.2,
+      "risk_percentile": 96.2,
       "period": "2026-12-24",
       "data_frequency": "日频（交易日）",
       "source_date": "2026-12-24",
@@ -94,7 +94,7 @@
       "sample_count": 5252,
       "history_start": "1985-01-01",
       "note": "美元指数收盘值，与底稿逐点回测。",
-      "processed_value": 106.211,
+      "processed_value": 106.064,
       "baseline_as_of": "2026-08-05",
       "percentile_method": "Wind底稿历史CDF + 公开增量序列 + PERCENTRANK.EXC插值",
       "source_validation": {
